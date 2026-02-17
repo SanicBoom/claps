@@ -1,0 +1,18 @@
+{
+  "name": "claps",
+  "version": "1.0.0",
+  "license": "CC0-1.0",
+  "attribution": "Samples from VCSL (https://github.com/sgossner/VCSL)",
+  "samples": {
+    "rr1": "Clap_rr1.wav",
+    "rr2": "Clap_rr2.wav",
+    "rr3": "Clap_rr3.wav",
+    "rr4": "Clap_rr4.wav",
+    "rr5": "Clap_rr5.wav",
+    "rr6": "Clap_rr6.wav",
+    "vl1": "SoloClap_vl1.wav",
+    "vl2": "SoloClap_vl2.wav",
+    "vl3": "SoloClap_vl3.wav",
+    "vl4": "SoloClap_vl4.wav"
+  }
+}
